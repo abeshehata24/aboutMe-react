@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/aboutMe-react/static/css/main.077e2d70.css",
+    "main.js": "/aboutMe-react/static/js/main.2d3ecd57.js",
+    "index.html": "/aboutMe-react/index.html",
+    "main.077e2d70.css.map": "/aboutMe-react/static/css/main.077e2d70.css.map",
+    "main.2d3ecd57.js.map": "/aboutMe-react/static/js/main.2d3ecd57.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.077e2d70.css",
+    "static/js/main.2d3ecd57.js"
+  ]
+}
